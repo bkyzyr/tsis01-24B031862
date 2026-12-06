@@ -304,7 +304,7 @@ requirements, risks, file structure
 an unneeded login page, vague acceptance criteria
 
 ## Changes made
-[НАПИШИ, что ты изменила, и номер коммита]
+did not change anything, commit number 1
 
 ## Verification sources
 course brief, submission guide

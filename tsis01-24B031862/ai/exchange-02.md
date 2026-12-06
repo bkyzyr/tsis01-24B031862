@@ -100,7 +100,7 @@ Kept the whole basic functions and design of this version from Bolt.new.
 html lang did not change, text not in Kazakh, an external font was loaded.
 
 ## Changes made
-[НАПИШИ, что ты исправила, и номер коммита]
+Didn't change anything, commit number 1
 
 ## Verification sources
 DevTools, W3C validator, tests T-01 to T-16
