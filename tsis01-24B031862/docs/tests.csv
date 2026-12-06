@@ -1,0 +1,17 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix;
+T-01,AC-01,language,Open the home page and click RU,All text is Russian and <html lang> is ru;
+T-02,AC-02,language,Open the home page and click KK,All text is Kazakh and <html lang> is kk;
+T-03,AC-03,language,Open the home page and click EN,All text is English and <html lang> is en;
+"T-04,AC-01,language,""Select RU, reload the page and scroll through every section"",Language stays Russian after reload and no section is left in another language";
+"T-05,AC-04,content,Scroll to the education section,""KBTU, major and previous school are visible""";
+"T-06,AC-05,privacy,""Read the contact and privacy sections, then press Ctrl+F and search for phone, address and +7"",Only an email address and links are shown"; no phone number or home address
+"T-07,AC-06,responsive,""Open DevTools device toolbar at 375 px width, scroll the whole page and run document.documentElement.scrollWidth <= window.innerWidth in the console"",No horizontal scrollbar"; the console prints true
+"T-08,AC-07,responsive,""At 375 px tap the menu button, open a link, then try the language buttons"",""Menu opens, links work, language buttons stay reachable""";
+T-09,AC-08,links,Click every link in the projects and contact sections,All links open over HTTPS and none is broken;
+T-10,AC-09,accessibility,Run [...document.images].filter(i => !i.alt) in the console,The result is an empty array;
+"T-11,,accessibility,""Press Tab repeatedly from the top of the page, without using the mouse"",""Focus is always visible, the order is logical, menu and language buttons can be used""";
+T-12,,browser,Open the site in Chrome and in a second browser (Firefox or Edge) and switch all three languages,Same layout and the same behaviour in both;
+"T-13,,security,""Open the DevTools Network tab, reload the page and filter by http:"",No request uses http:// and the console shows no mixed-content warning";
+"T-14,,security,""Search the repository, including its commit history, for password, token, secret and key"",Nothing is found";
+T-15,,error handling,Open https://[your-site]/does-not-exist.html,The server shows a 404 page and the main site is still reachable ;
+"T-16,,deployment,""Open the public HTTPS URL in a private window, switch all three languages, then repeat on a phone"",""All three languages work, Kazakh letters (ә ғ қ ң ө ұ ү һ і) display correctly and the padlock is shown""";
