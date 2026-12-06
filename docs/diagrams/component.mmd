@@ -1,0 +1,15 @@
+flowchart LR
+  subgraph Browser
+    HTML["index.html<br/>sections: data-section<br/>text: data-i18n"]
+    CSS["css/style.css"]
+    MAIN["js/main.js<br/>language switch, menu"]
+    TR["js/translations.js<br/>kk, ru, en"]
+    LS[("localStorage<br/>key: lang")]
+    IMG["assets/profile.jpg"]
+  end
+  Host["InfinityFree htdocs (HTTPS)"] --> HTML
+  HTML --> CSS
+  HTML --> MAIN
+  HTML --> IMG
+  MAIN --> TR
+  MAIN <--> LS
