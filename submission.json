@@ -1,0 +1,21 @@
+{
+  "student_id": "24B031862",
+  "full_name": "Kyzyr Balzhan",
+  "group": " Tue, 13 - 16",
+  "site_url": "https://24b031862.freedev.app",
+  "repo_url": "https://github.com/bkyzyr/tsis01-24B031862",
+  "release_tag": "v1.0",
+  "vibe_platform": "Bolt.new",
+  "vibe_project_url": "https://kyzyr-balzhan-person-km60.bolt.host",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Static site with no backend or database; contact links rely on external email/social clients rather than a server-side form.",
+    "Selected interface language preference is not persisted across browser sessions or page reloads.",
+    "No user authentication or admin dashboard; content updates require editing source files in the repository."
+  ]
+}
