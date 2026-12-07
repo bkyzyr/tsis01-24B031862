@@ -1,6 +1,0 @@
-URL: https://24b031862.freedev.app
-Commit: v1.0
-Test credentials: not required
-Known limitations: "Static site with no backend or database; contact links rely on external email/social clients rather than a server-side form.",
-    "Selected interface language preference is not persisted across browser sessions or page reloads.",
-    "No user authentication or admin dashboard; content updates require editing source files in the repository."
